@@ -1,4 +1,4 @@
-# Módulo 6: LangGraph by @alzamoralabs
+# LangGraph - Workflows, Agent y MultiAgents
 
 Introducción y ejemplos de uso de **LangGraph**, una librería para construir aplicaciones con flujos de trabajo basados en grafos utilizando modelos de lenguaje.
 
